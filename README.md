@@ -26,3 +26,26 @@ ethiopia-fi-forecast/
 ├── data_enrichment_log.md # Documentation of added indicators
 ├── requirements.txt     # Python dependencies
 └── README.md            # Project documentation
+
+# Ethiopia Financial Inclusion: 2030 Strategic AI Forecast
+
+## 📌 Project Overview
+This project analyzes the historical trajectory of financial inclusion in Ethiopia and uses AI-driven forecasting to predict whether the nation will meet its **70% inclusion target by 2030**. This study highlights the 2021 "Digital Pivot" caused by the launch of Telebirr and policy liberalization.
+
+## 🚀 Key Findings
+- **Historical Growth:** Financial inclusion has grown significantly from its 2011 baseline.
+- **The 2021 Pivot:** The launch of Telebirr and entry of M-Pesa acted as a "Big Bang" moment, accelerating digital account ownership.
+- **AI Forecast:** Using Meta's **Prophet** model with logistic growth constraints, Ethiopia is projected to reach **[INSERT YOUR % FROM CELL 4]** by 2030.
+- **Verdict:** [Target Achieved / Policy Acceleration Needed]
+
+## 🛠️ Project Structure
+- `data/raw/`: Original Excel datasets.
+- `data/processed/`: Standardized CSV files used for modeling.
+- `notebooks/`: Final analysis and visualization cells.
+- `requirements.txt`: Necessary Python libraries.
+
+## 💻 Installation & Usage
+1. Clone this repository.
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
